@@ -10,6 +10,12 @@ Compare the [earlier article](evidence/articles/v71.html) with [the revision](ev
 
 Spacefast hosts Robot Famous. We selected Spacefast for coverage and recorded these observations ourselves. The checks cover public URLs on one project. They cannot predict private invitation behavior, continuous uptime or results on another site.
 
+## Did a fresh request see the new content without a cache workaround?
+
+We requested the [public article](https://index.robotfamous.com/research/robot-famous-spacefast/) before and after an edit. We used the same address, without a query string, cookies, redirect following or a cache override. Both requests returned HTTP 200. The second response included a new section on client handoff. The version header and the article digest both changed.
+
+Read the [before record](public-update/before.json) and [after record](public-update/after.json). They record the UTC time, selected headers, headings and SHA-256 of the exact UTF-8 bytes between the article tags. Run `python3 public-update/verify_observations.py` to check the saved fragments offline. This checks the consistency of our captures. Two observations cannot establish propagation time, browser cache behavior or what another region served.
+
 ## How do six publishing workflows compare?
 
 The [2026 comparison](https://index.robotfamous.com/research/ai-publishing-2026/) records documentation and controlled local browser checks. All six hosted trials remain unmeasured. See the [comparison data](evidence/data/report.json).

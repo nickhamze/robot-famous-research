@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-26T23:48:46.619764+00:00",
+  "url": "https://index.robotfamous.com/research/robot-famous-spacefast/",
+  "status": 200,
+  "redirects_followed": false,
+  "headers": {
+    "date": "Sat, 26 Dec 2026 23:48:46 GMT",
+    "cache-control": "public, s-maxage=540, max-age=0, must-revalidate, stale-while-revalidate=60",
+    "x-spacefast-version": "ver_4deb5e050d72485db05e5439bc0d5eb1",
+    "etag": "\"ffe9be0f323f3196b949941924b70f4bc44cd9c653b940e60df866e8f236ff0b\""
+  },
+  "article_sha256": "40fa82025b57ddce3e23eeca485d94cdceb1e6f3e9beb517d9f9e61b0f20d8bc",
+  "headings": [
+    "Does Spacefast keep the same URL after an update?",
+    "What changed when we republished this page?",
+    "Did the search endpoint keep working?",
+    "When would we use Spacefast for a client?",
+    "What the 881-answer release covered",
+    "The release check stopped on a 503",
+    "Successful submission did not mean discovery",
+    "What another publisher can reuse"
+  ]
+}
