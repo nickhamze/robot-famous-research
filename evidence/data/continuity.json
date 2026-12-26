@@ -1,0 +1,24 @@
+{
+  "url": "https://index.robotfamous.com/research/robot-famous-spacefast/",
+  "scope": "First-party production checks. Retained check logs show HTTP 200 and passed article comparison against local builds. SHA-256 covers the UTF-8 article interior from each build, not a raw HTTP capture. The heading changed between releases 71 and 72. This is a public page, not a private preview or an uptime study.",
+  "observations": [
+    {
+      "release": 71,
+      "heading": "What running 881 answers on Spacefast taught Robot Famous",
+      "article_sha256": "adfcb8969490212e20df4d1fa3030950f5a01050cf5bd45b9ba35fe32efc1f6f",
+      "http": 200
+    },
+    {
+      "release": 72,
+      "heading": "Does Spacefast keep the same URL after an update?",
+      "article_sha256": "cfc143f6e747fb44e3e0551ebc633722f97cfb088165d7b89dab325d53501f18",
+      "http": 200
+    },
+    {
+      "release": 73,
+      "heading": "Does Spacefast keep the same URL after an update?",
+      "article_sha256": "cfc143f6e747fb44e3e0551ebc633722f97cfb088165d7b89dab325d53501f18",
+      "http": 200
+    }
+  ]
+}

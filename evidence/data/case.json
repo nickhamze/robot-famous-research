@@ -1,0 +1,153 @@
+{
+  "title": "Robot Famous: 881-answer Spacefast release checkpoint",
+  "observed": "2026-12-26",
+  "preparedFrom": "Retained local evidence only; no new remote verification",
+  "relationship": "Spacefast hosts Robot Famous; this is evidence from our own service.",
+  "sanitization": "Selected public facts. Internal source file labels and hashes of unavailable private logs removed. Public release headers and URLs retained.",
+  "observations": [
+    {
+      "kind": "release-log",
+      "answerCount": 881,
+      "aiPublishingTopicCount": 10,
+      "limit": "Recorded assertions; not a current count or full response archive."
+    },
+    {
+      "kind": "format-and-access-check",
+      "statuses": {
+        "answerJSON": 200,
+        "answerHTML": 200,
+        "answerMarkdown": 200,
+        "privateEditorialTables": [
+          401,
+          401
+        ]
+      },
+      "limit": "Sampled answer and two table requests; no comprehensive security verdict."
+    },
+    {
+      "kind": "stable-url",
+      "date": "2026-12-26",
+      "utc": [
+        "03:01:49",
+        "03:09:54",
+        "03:20:28",
+        "04:15:26"
+      ],
+      "distinctVersions": 4,
+      "httpStatuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "firstBytes": 3292,
+      "lastBytes": 3593,
+      "limit": "One identical search URL at four moments, no redirects followed; not uptime or content equivalence.",
+      "requests": [
+        {
+          "utc": "2026-12-26T03:01:49+00:00",
+          "version": "ver_924e1059d78942b59c341ae3c3044664",
+          "status": 200,
+          "bytes": 3292,
+          "url": "https://index.robotfamous.com/v1/search?q=I+want+my+ten+percent+discount+code+to+reduce+the+price+of+one+particular+product+only.+Where+do+I+set+that%3F&limit=5"
+        },
+        {
+          "utc": "2026-12-26T03:09:54+00:00",
+          "version": "ver_2fa7335cefb14a66b6880b256c93d00b",
+          "status": 200,
+          "bytes": 3292,
+          "url": "https://index.robotfamous.com/v1/search?q=I+want+my+ten+percent+discount+code+to+reduce+the+price+of+one+particular+product+only.+Where+do+I+set+that%3F&limit=5"
+        },
+        {
+          "utc": "2026-12-26T03:20:28+00:00",
+          "version": "ver_40cbe828187541fa998cfc870f41a92a",
+          "status": 200,
+          "bytes": 3292,
+          "url": "https://index.robotfamous.com/v1/search?q=I+want+my+ten+percent+discount+code+to+reduce+the+price+of+one+particular+product+only.+Where+do+I+set+that%3F&limit=5"
+        },
+        {
+          "utc": "2026-12-26T04:15:26+00:00",
+          "version": "ver_078e4bb630af4873a0ab1647dcbcdabc",
+          "status": 200,
+          "bytes": 3593,
+          "url": "https://index.robotfamous.com/v1/search?q=I+want+my+ten+percent+discount+code+to+reduce+the+price+of+one+particular+product+only.+Where+do+I+set+that%3F&limit=5"
+        }
+      ]
+    },
+    {
+      "kind": "discovery-submission",
+      "urlCount": 5,
+      "httpStatus": 200,
+      "utc": "2026-12-26T16:15:50.270175+00:00",
+      "limit": "Submission acceptance only; no indexing or citation proof."
+    },
+    {
+      "kind": "directory-failure-and-recovery",
+      "initial": {
+        "status": "hold",
+        "directoryHTTP": 503,
+        "retryAfterSeconds": 60
+      },
+      "later": {
+        "status": "pass",
+        "directoryHTTP": 200
+      },
+      "limit": "No outage duration or root cause established."
+    },
+    {
+      "kind": "five-answer-release",
+      "completedRevisions": [
+        1461,
+        1462,
+        1463,
+        1464,
+        1465
+      ],
+      "status": "pass",
+      "remainingIds": [],
+      "scope": "All catalog records, sitemap and changes; first revision also checked across formats, REST and MCP."
+    }
+  ],
+  "notMeasured": [
+    "comparative host performance",
+    "hosted benchmark deployments",
+    "publishing effort or elapsed time",
+    "cost",
+    "traffic",
+    "conversions",
+    "citations",
+    "uninterrupted uptime"
+  ],
+  "stableUrlEvidence": [
+    {
+      "utc": "2026-12-26T03:01:49+00:00",
+      "version": "ver_924e1059d78942b59c341ae3c3044664",
+      "status": 200,
+      "bytes": 3292,
+      "url": "https://index.robotfamous.com/v1/search?q=I+want+my+ten+percent+discount+code+to+reduce+the+price+of+one+particular+product+only.+Where+do+I+set+that%3F&limit=5"
+    },
+    {
+      "utc": "2026-12-26T03:09:54+00:00",
+      "version": "ver_2fa7335cefb14a66b6880b256c93d00b",
+      "status": 200,
+      "bytes": 3292,
+      "url": "https://index.robotfamous.com/v1/search?q=I+want+my+ten+percent+discount+code+to+reduce+the+price+of+one+particular+product+only.+Where+do+I+set+that%3F&limit=5"
+    },
+    {
+      "utc": "2026-12-26T03:20:28+00:00",
+      "version": "ver_40cbe828187541fa998cfc870f41a92a",
+      "status": 200,
+      "bytes": 3292,
+      "url": "https://index.robotfamous.com/v1/search?q=I+want+my+ten+percent+discount+code+to+reduce+the+price+of+one+particular+product+only.+Where+do+I+set+that%3F&limit=5"
+    },
+    {
+      "utc": "2026-12-26T04:15:26+00:00",
+      "version": "ver_078e4bb630af4873a0ab1647dcbcdabc",
+      "status": 200,
+      "bytes": 3593,
+      "url": "https://index.robotfamous.com/v1/search?q=I+want+my+ten+percent+discount+code+to+reduce+the+price+of+one+particular+product+only.+Where+do+I+set+that%3F&limit=5"
+    }
+  ],
+  "question": "Does Spacefast keep the same URL after an update?",
+  "canonical": "https://index.robotfamous.com/research/robot-famous-spacefast/"
+}

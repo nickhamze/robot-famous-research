@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "title": "State of AI Website Publishing 2026",
+  "revision": 1,
+  "checked_at_utc": "2026-12-26",
+  "method": "Original qualitative synthesis of six official documentation sets and previously recorded local experiments. No new external deployments.",
+  "selection": "Purposive sample of the six providers already covered by this desk; not a market census.",
+  "disclosure": {
+    "robot_famous_host": "Spacefast",
+    "coverage_requested_for": "Spacefast",
+    "affiliate_routing": false
+  },
+  "providers": [
+    {
+      "provider": "Spacefast",
+      "documented_entry": "Agent connection, CLI, prebuilt output and Git",
+      "documented_release_model": "Preview versions, promotion and rollback",
+      "practical_question": "Who owns the Space, which project receives the next edit, and who can view signed out?",
+      "sources": [
+        {
+          "url": "https://spacefast.com/docs/quickstart/",
+          "accessed_utc": "2026-12-26",
+          "evidence_type": "official_documentation"
+        }
+      ],
+      "hosted_test_performed_for_report": false,
+      "measurements": {
+        "deployment_seconds": null,
+        "manual_steps": null,
+        "monthly_cost_usd": null,
+        "uptime_percent": null,
+        "performance_score": null
+      }
+    },
+    {
+      "provider": "GitHub Pages",
+      "documented_entry": "Repository source or Actions artifact",
+      "documented_release_model": "Configured publishing source/workflow",
+      "practical_question": "Is the static content eligible and is public access acceptable?",
+      "sources": [
+        {
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site",
+          "accessed_utc": "2026-12-26",
+          "evidence_type": "official_documentation"
+        },
+        {
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+          "accessed_utc": "2026-12-26",
+          "evidence_type": "official_documentation"
+        }
+      ],
+      "hosted_test_performed_for_report": false,
+      "measurements": {
+        "deployment_seconds": null,
+        "manual_steps": null,
+        "monthly_cost_usd": null,
+        "uptime_percent": null,
+        "performance_score": null
+      }
+    },
+    {
+      "provider": "Netlify",
+      "documented_entry": "Git, CLI, API, AI agents and built-folder upload",
+      "documented_release_model": "Preview and production deployments",
+      "practical_question": "Is this built output or source requiring a build, and who can view it?",
+      "sources": [
+        {
+          "url": "https://docs.netlify.com/deploy/create-deploys/",
+          "accessed_utc": "2026-12-26",
+          "evidence_type": "official_documentation"
+        }
+      ],
+      "hosted_test_performed_for_report": false,
+      "measurements": {
+        "deployment_seconds": null,
+        "manual_steps": null,
+        "monthly_cost_usd": null,
+        "uptime_percent": null,
+        "performance_score": null
+      }
+    },
+    {
+      "provider": "Vercel",
+      "documented_entry": "Development project deployment, including CLI",
+      "documented_release_model": "Deployment URLs; first deploy targets production in current documentation",
+      "practical_question": "Is the initial release safe for production and are its environment variables correct?",
+      "sources": [
+        {
+          "url": "https://vercel.com/docs/deployments",
+          "accessed_utc": "2026-12-26",
+          "evidence_type": "official_documentation"
+        },
+        {
+          "url": "https://vercel.com/docs/plans/hobby",
+          "accessed_utc": "2026-12-26",
+          "evidence_type": "official_documentation"
+        }
+      ],
+      "hosted_test_performed_for_report": false,
+      "measurements": {
+        "deployment_seconds": null,
+        "manual_steps": null,
+        "monthly_cost_usd": null,
+        "uptime_percent": null,
+        "performance_score": null
+      }
+    },
+    {
+      "provider": "Lovable",
+      "documented_entry": "Project editor or project chat",
+      "documented_release_model": "Published hosted copy; later edits require publication",
+      "practical_question": "Does the audience match intended readers and are dependencies working?",
+      "sources": [
+        {
+          "url": "https://docs.lovable.dev/features/publish",
+          "accessed_utc": "2026-12-26",
+          "evidence_type": "official_documentation"
+        }
+      ],
+      "hosted_test_performed_for_report": false,
+      "measurements": {
+        "deployment_seconds": null,
+        "manual_steps": null,
+        "monthly_cost_usd": null,
+        "uptime_percent": null,
+        "performance_score": null
+      }
+    },
+    {
+      "provider": "Replit",
+      "documented_entry": "App in Project Editor",
+      "documented_release_model": "Published snapshot separate from editor; multiple deployment types",
+      "practical_question": "Which runtime pattern does this application require?",
+      "sources": [
+        {
+          "url": "https://docs.replit.com/learn/projects-and-artifacts/replit-deployments",
+          "accessed_utc": "2026-12-26",
+          "evidence_type": "official_documentation"
+        }
+      ],
+      "hosted_test_performed_for_report": false,
+      "measurements": {
+        "deployment_seconds": null,
+        "manual_steps": null,
+        "monthly_cost_usd": null,
+        "uptime_percent": null,
+        "performance_score": null
+      }
+    }
+  ],
+  "local_evidence": [
+    {
+      "path": "https://index.robotfamous.com/answers/ai-hosting-workflows",
+      "type": "local_fixtures",
+      "scope": "Five fictional static applications; no provider ranking; public synthetic dashboard and browser-local task storage."
+    },
+    {
+      "path": "https://index.robotfamous.com/answers/ai-site-missing-assets",
+      "type": "controlled_local_browser",
+      "scope": "Five cases; missing CSS and image returned 200 text/html but did not render. No provider default inferred.",
+      "observations": [
+        {
+          "id": "relative-subfolder",
+          "mode": "strict",
+          "works": true,
+          "visible": {
+            "background": "rgb(17, 34, 51)",
+            "imageLoaded": true
+          },
+          "passed": true,
+          "asset_requests": [
+            {
+              "path": "/preview/assets/style.css",
+              "status": 200,
+              "contentType": "text/css"
+            },
+            {
+              "path": "/preview/assets/logo.svg",
+              "status": 200,
+              "contentType": "image/svg+xml"
+            }
+          ]
+        },
+        {
+          "id": "root-under-subfolder",
+          "mode": "strict",
+          "works": false,
+          "visible": {
+            "background": "rgba(0, 0, 0, 0)",
+            "imageLoaded": false
+          },
+          "passed": true,
+          "asset_requests": [
+            {
+              "path": "/assets/style.css",
+              "status": 404,
+              "contentType": "text/plain"
+            },
+            {
+              "path": "/assets/logo.svg",
+              "status": 404,
+              "contentType": "text/plain"
+            }
+          ]
+        },
+        {
+          "id": "case-insensitive-emulation",
+          "mode": "insensitive",
+          "works": true,
+          "visible": {
+            "background": "rgb(17, 34, 51)",
+            "imageLoaded": true
+          },
+          "passed": true,
+          "asset_requests": [
+            {
+              "path": "/preview/assets/Style.css",
+              "status": 200,
+              "contentType": "text/css"
+            },
+            {
+              "path": "/preview/assets/Logo.svg",
+              "status": 200,
+              "contentType": "image/svg+xml"
+            }
+          ]
+        },
+        {
+          "id": "case-sensitive-server",
+          "mode": "strict",
+          "works": false,
+          "visible": {
+            "background": "rgba(0, 0, 0, 0)",
+            "imageLoaded": false
+          },
+          "passed": true,
+          "asset_requests": [
+            {
+              "path": "/preview/assets/Style.css",
+              "status": 404,
+              "contentType": "text/plain"
+            },
+            {
+              "path": "/preview/assets/Logo.svg",
+              "status": 404,
+              "contentType": "text/plain"
+            }
+          ]
+        },
+        {
+          "id": "missing-html-fallback",
+          "mode": "fallback",
+          "works": false,
+          "visible": {
+            "background": "rgba(0, 0, 0, 0)",
+            "imageLoaded": false
+          },
+          "passed": true,
+          "asset_requests": [
+            {
+              "path": "/preview/assets/missing.css",
+              "status": 200,
+              "contentType": "text/html"
+            },
+            {
+              "path": "/preview/assets/missing.svg",
+              "status": 200,
+              "contentType": "text/html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "https://index.robotfamous.com/answers/dashboard-data-access",
+      "type": "local_http_integration",
+      "scope": "Session boundary and invalidation checks; demo login is not identity authentication; no provider, CDN or browser cache test."
+    }
+  ],
+  "interpretation_rules": [
+    "Null means unmeasured, never zero.",
+    "Documentation is vendor-authored evidence, not an exercised capability.",
+    "Local evidence does not establish hosted performance, security or provider behavior.",
+    "Annual title does not imply market share, adoption or year-over-year measurements.",
+    "Verify changing plans, prices, defaults and entitlements before purchase or release."
+  ],
+  "handoff": {
+    "basis": "Documented example, no live expiry test",
+    "standalone_spacefast": {
+      "start_utc": "Friday 09:00",
+      "pause_utc_if_unchanged": "Saturday 18:20",
+      "normal_serving_minutes": 2000,
+      "max_anonymous_days_from_creation": 30,
+      "recovery_days": 7,
+      "source": "https://spacefast.com/docs/agents/anonymous-and-claim/"
+    },
+    "live_vs_version": "https://spacefast.com/docs/guides/update-a-space/",
+    "invitations": "https://spacefast.com/docs/share/people/",
+    "hosted_mcp_examples": [
+      "https://spacefast.com/docs/connect/hosted-mcp/",
+      "https://vercel.com/docs/agent-resources/vercel-mcp"
+    ]
+  }
+}
