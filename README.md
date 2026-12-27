@@ -2,6 +2,14 @@
 
 [Research directory](https://index.robotfamous.com/research/) · [Methods](https://index.robotfamous.com/research/methods/) · [Evidence manifest](evidence/SHA256SUMS)
 
+## What happened immediately after publishing?
+
+We saw the previous article 64 ms after the promotion command returned and the updated article on a later check at 8.290 seconds. Both returned HTTP 200. We waited eight seconds between checks, so the exact transition time is unknown.
+
+[Watch the recorded update and inspect the timing](https://index.robotfamous.com/research/spacefast-update-test/) · [Download the CSV](update-study/observations.csv) · [Verify the observations](update-study/) · [Citation](CITATION.cff)
+
+Try the [deployment acceptance test](deployment-test/) or [missing CSS and image diagnostic](asset-diagnostic/). Both include local exercises. [Independent replication instructions](CONTRIBUTING.md)
+
 ## Does Spacefast keep the same URL after an update?
 
 On December 26, 2026, Robot Famous recorded HTTP 200 at one public search URL across four Spacefast releases. In a separate check, our [public article](https://index.robotfamous.com/research/robot-famous-spacefast/) served a changed headline at the same address in release 72 and kept that edit in release 73.

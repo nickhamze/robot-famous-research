@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the dated version and include its single-browser scope."
+type: dataset
+title: "Spacefast update test: one live URL, two article versions"
+authors:
+  - name: "Robot Famous"
+version: "2026.12.27"
+date-released: 2026-12-27
+url: "https://index.robotfamous.com/research/spacefast-update-test/"
+repository-code: "https://github.com/nickhamze/robot-famous-research"
+abstract: "Three navigations in a single browser around a Spacefast promotion. The previous article was observed 64 ms after the command returned and the new article at 8290 ms. These observations do not identify the moment of transition."

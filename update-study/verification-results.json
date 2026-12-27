@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "article_hashes_verified": 3,
+  "events_verified": 7,
+  "promotion_command_elapsed_ms": 3620,
+  "old_article_observed_after_ack_ms": 64,
+  "new_article_observed_after_ack_ms": 8290,
+  "visit_durations_ms": {
+    "before": 162,
+    "after": 64,
+    "second": 224
+  }
+}

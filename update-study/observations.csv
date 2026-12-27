@@ -1,0 +1,8 @@
+type,utc,ms,start,duration_ms,status,url,redirected,marker,version,cache,age,etag,article_sha256,observed
+browser-ready,2026-12-27T00:21:58.917Z,359,,,,,,,,,,,,
+before,2026-12-27T00:21:59.079Z,521,359,162,200,https://index.robotfamous.com/research/robot-famous-spacefast/,False,False,ver_4deb5e050d72485db05e5439bc0d5eb1,"public, s-maxage=540, max-age=0, must-revalidate, stale-while-revalidate=60",,"W/""ffe9be0f323f3196b949941924b70f4bc44cd9c653b940e60df866e8f236ff0b""",40fa82025b57ddce3e23eeca485d94cdceb1e6f3e9beb517d9f9e61b0f20d8bc,
+promotion-start,2026-12-27T00:22:02.580Z,4023,,,,,,,,,,,,
+promotion-ack,2026-12-27T00:22:06.201Z,7643,,,,,,,,,,,,
+after,2026-12-27T00:22:06.265Z,7707,7643,64,200,https://index.robotfamous.com/research/robot-famous-spacefast/,False,False,ver_4deb5e050d72485db05e5439bc0d5eb1,"public, s-maxage=540, max-age=0, must-revalidate, stale-while-revalidate=60",,"W/""ffe9be0f323f3196b949941924b70f4bc44cd9c653b940e60df866e8f236ff0b""",40fa82025b57ddce3e23eeca485d94cdceb1e6f3e9beb517d9f9e61b0f20d8bc,
+second,2026-12-27T00:22:14.491Z,15933,15709,224,200,https://index.robotfamous.com/research/robot-famous-spacefast/,False,True,ver_0da4f520ac4d406a9f83e3b221b7c378,"public, s-maxage=540, max-age=0, must-revalidate, stale-while-revalidate=60",,"W/""7798de612f78f12c4e044851affde04f1745915d6589f534debfdde30a6bd0b7""",b53a21927a0df863c850813f156e7e4c86685c46bb7fdb6f9ccbb1a400d7c203,
+end,2026-12-27T00:22:18.993Z,20435,,,,,,,,,,,,True

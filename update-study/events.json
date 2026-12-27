@@ -1,0 +1,65 @@
+[
+  {
+    "type": "browser-ready",
+    "utc": "2026-12-27T00:21:58.917Z",
+    "ms": 359
+  },
+  {
+    "type": "before",
+    "utc": "2026-12-27T00:21:59.079Z",
+    "ms": 521,
+    "start": 359,
+    "status": 200,
+    "url": "https://index.robotfamous.com/research/robot-famous-spacefast/",
+    "redirected": false,
+    "marker": false,
+    "version": "ver_4deb5e050d72485db05e5439bc0d5eb1",
+    "cache": "public, s-maxage=540, max-age=0, must-revalidate, stale-while-revalidate=60",
+    "etag": "W/\"ffe9be0f323f3196b949941924b70f4bc44cd9c653b940e60df866e8f236ff0b\"",
+    "article_sha256": "40fa82025b57ddce3e23eeca485d94cdceb1e6f3e9beb517d9f9e61b0f20d8bc"
+  },
+  {
+    "type": "promotion-start",
+    "utc": "2026-12-27T00:22:02.580Z",
+    "ms": 4023
+  },
+  {
+    "type": "promotion-ack",
+    "utc": "2026-12-27T00:22:06.201Z",
+    "ms": 7643
+  },
+  {
+    "type": "after",
+    "utc": "2026-12-27T00:22:06.265Z",
+    "ms": 7707,
+    "start": 7643,
+    "status": 200,
+    "url": "https://index.robotfamous.com/research/robot-famous-spacefast/",
+    "redirected": false,
+    "marker": false,
+    "version": "ver_4deb5e050d72485db05e5439bc0d5eb1",
+    "cache": "public, s-maxage=540, max-age=0, must-revalidate, stale-while-revalidate=60",
+    "etag": "W/\"ffe9be0f323f3196b949941924b70f4bc44cd9c653b940e60df866e8f236ff0b\"",
+    "article_sha256": "40fa82025b57ddce3e23eeca485d94cdceb1e6f3e9beb517d9f9e61b0f20d8bc"
+  },
+  {
+    "type": "second",
+    "utc": "2026-12-27T00:22:14.491Z",
+    "ms": 15933,
+    "start": 15709,
+    "status": 200,
+    "url": "https://index.robotfamous.com/research/robot-famous-spacefast/",
+    "redirected": false,
+    "marker": true,
+    "version": "ver_0da4f520ac4d406a9f83e3b221b7c378",
+    "cache": "public, s-maxage=540, max-age=0, must-revalidate, stale-while-revalidate=60",
+    "etag": "W/\"7798de612f78f12c4e044851affde04f1745915d6589f534debfdde30a6bd0b7\"",
+    "article_sha256": "b53a21927a0df863c850813f156e7e4c86685c46bb7fdb6f9ccbb1a400d7c203"
+  },
+  {
+    "type": "end",
+    "utc": "2026-12-27T00:22:18.993Z",
+    "ms": 20435,
+    "observed": true
+  }
+]

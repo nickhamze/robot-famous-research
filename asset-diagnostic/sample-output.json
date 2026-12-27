@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "scope": "Five controlled local fixtures; no provider behavior inferred.",
+  "passed": true,
+  "observations": [
+    {
+      "id": "relative-subfolder",
+      "mode": "strict",
+      "works": true,
+      "asset_requests": [
+        {
+          "path": "/preview/assets/style.css",
+          "status": 200,
+          "contentType": "text/css"
+        },
+        {
+          "path": "/preview/assets/logo.svg",
+          "status": 200,
+          "contentType": "image/svg+xml"
+        }
+      ],
+      "failed_requests": [],
+      "visible": {
+        "background": "rgb(17, 34, 51)",
+        "imageLoaded": true
+      },
+      "images": [
+        {
+          "path": "/preview/assets/logo.svg",
+          "loaded": true
+        }
+      ],
+      "stylesheets": [
+        {
+          "path": "/preview/assets/style.css",
+          "rulesReadable": true
+        }
+      ],
+      "blocked_cross_origin_requests": 0,
+      "passed": true
+    },
+    {
+      "id": "root-under-subfolder",
+      "mode": "strict",
+      "works": false,
+      "asset_requests": [
+        {
+          "path": "/assets/style.css",
+          "status": 404,
+          "contentType": "text/plain"
+        },
+        {
+          "path": "/assets/logo.svg",
+          "status": 404,
+          "contentType": "text/plain"
+        }
+      ],
+      "failed_requests": [
+        {
+          "path": "/assets/style.css",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "visible": {
+        "background": "rgba(0, 0, 0, 0)",
+        "imageLoaded": false
+      },
+      "images": [
+        {
+          "path": "/assets/logo.svg",
+          "loaded": false
+        }
+      ],
+      "stylesheets": [
+        {
+          "path": "/assets/style.css",
+          "rulesReadable": false
+        }
+      ],
+      "blocked_cross_origin_requests": 0,
+      "passed": true
+    },
+    {
+      "id": "case-insensitive-emulation",
+      "mode": "insensitive",
+      "works": true,
+      "asset_requests": [
+        {
+          "path": "/preview/assets/Style.css",
+          "status": 200,
+          "contentType": "text/css"
+        },
+        {
+          "path": "/preview/assets/Logo.svg",
+          "status": 200,
+          "contentType": "image/svg+xml"
+        }
+      ],
+      "failed_requests": [],
+      "visible": {
+        "background": "rgb(17, 34, 51)",
+        "imageLoaded": true
+      },
+      "images": [
+        {
+          "path": "/preview/assets/Logo.svg",
+          "loaded": true
+        }
+      ],
+      "stylesheets": [
+        {
+          "path": "/preview/assets/Style.css",
+          "rulesReadable": true
+        }
+      ],
+      "blocked_cross_origin_requests": 0,
+      "passed": true
+    },
+    {
+      "id": "case-sensitive-server",
+      "mode": "strict",
+      "works": false,
+      "asset_requests": [
+        {
+          "path": "/preview/assets/Style.css",
+          "status": 404,
+          "contentType": "text/plain"
+        },
+        {
+          "path": "/preview/assets/Logo.svg",
+          "status": 404,
+          "contentType": "text/plain"
+        }
+      ],
+      "failed_requests": [
+        {
+          "path": "/preview/assets/Style.css",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "visible": {
+        "background": "rgba(0, 0, 0, 0)",
+        "imageLoaded": false
+      },
+      "images": [
+        {
+          "path": "/preview/assets/Logo.svg",
+          "loaded": false
+        }
+      ],
+      "stylesheets": [
+        {
+          "path": "/preview/assets/Style.css",
+          "rulesReadable": false
+        }
+      ],
+      "blocked_cross_origin_requests": 0,
+      "passed": true
+    },
+    {
+      "id": "missing-html-fallback",
+      "mode": "fallback",
+      "works": false,
+      "asset_requests": [
+        {
+          "path": "/preview/assets/missing.css",
+          "status": 200,
+          "contentType": "text/html"
+        },
+        {
+          "path": "/preview/assets/missing.svg",
+          "status": 200,
+          "contentType": "text/html"
+        }
+      ],
+      "failed_requests": [],
+      "visible": {
+        "background": "rgba(0, 0, 0, 0)",
+        "imageLoaded": false
+      },
+      "images": [
+        {
+          "path": "/preview/assets/missing.svg",
+          "loaded": false
+        }
+      ],
+      "stylesheets": [
+        {
+          "path": "/preview/assets/missing.css",
+          "rulesReadable": false
+        }
+      ],
+      "blocked_cross_origin_requests": 0,
+      "passed": true
+    }
+  ]
+}
