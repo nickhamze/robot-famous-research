@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "checks": [
+    "two revisions at same URL",
+    "missing expected text",
+    "wrong status",
+    "redirect",
+    "changed URL",
+    "unchanged body",
+    "same expected marker",
+    "HTTP live target",
+    "private HTTPS target",
+    "credential URL",
+    "query URL",
+    "empty expected text"
+  ]
+}
